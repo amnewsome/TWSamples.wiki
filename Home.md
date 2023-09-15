@@ -1,5 +1,3 @@
-# Heading 1
-
 # Overview
 Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
 # Instructions
@@ -19,8 +17,6 @@ Tables in the wiki:
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Heading 2
-
 ## Task
 ### Summary
 _In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
@@ -32,6 +28,4 @@ _In this section provide the steps that the users need to follow to achieve the 
 _In this section provide information on the expected result, once the user performs the steps of the task._
 ### Example
 _In this section example on performing the steps to achieve the expected result._
-### Heading 3
 
-Welcome to the TWSamples wiki!
