@@ -1,5 +1,5 @@
 # Overview
-Here you can find a set of example pages. You can use them as guidance on how to organize your own pages on GitHub.
+Here you can find a set of twsamples example pages. You can use them as guidance on how to organize your own pages on twsamples.
 # Instructions
 1. Choose the project to document.
 2. Define your target audience.
@@ -7,7 +7,7 @@ Here you can find a set of example pages. You can use them as guidance on how to
 4. Develop the UA asset.
 5. Publish the UA asset.
 # Templates
-To make your work easier, there are several templates that represent the different information types you can use to write your software documentation.
+To make your work easier, there are several tsamples templates that represent the different information types you can use to write your software documentation.
 When writing your pages, make sure you keep the different types of information clearly separated. This means that you use:
 
 | Information type | Description |
@@ -16,10 +16,10 @@ When writing your pages, make sure you keep the different types of information c
 | Task | Use it to provide instructional information, answering the question "How to do this?" |
 | Reference | Use it to provide additional information, such as a table with reference values, or additional information |
 
-## Concept
-### Summary
+## tsamples Concept
+### tsamples Summary
 _In this section provide a brief summary of the conceptual information you plan to provide. This should allow the users to understand what they will find on this page._
-### Detailed Overview
+### Detailed tsamples Overview
 _In this section provide the details related to your conceptual information. This should allow the users to deep dive into understanding the concept. Use appropriate graphic or video files to explain the details._
 ### Example
 _In this section provide an example of the conceptual information you plan to provide. A specific example often helps your users better understand a concept._
@@ -27,7 +27,7 @@ _In this section provide an example of the conceptual information you plan to pr
 
 ## Task
 ### Summary
-_In this section provide a brief summary of the task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
+_In this section provide a brief summary of the twsamples task or procedure information you plan to provide. This should allow the users to understand what they will achieve when following the steps described on this page._
 ### Prerequisites
 _In this section provide information on the steps, knowledge, or artifacts that the users need to have before trying to follow the steps of your task. This should ensure that the users are properly prepared to perform the steps described on this page._
 ### Steps
@@ -39,6 +39,6 @@ _In this section example on performing the steps to achieve the expected result.
 
 ## Reference
 ### Summary
-_In this section provide a brief summary of the reference information plan to provide. This should allow the users to understand what they will find on this page._
+_In this section provide a brief summary of the tsamples reference information plan to provide. This should allow the users to understand what they will find on this page._
 ### <Freestyle Heading>
-_Choose an appropriate heading for your reference information, then list it. Often the table format fits nice for reference information._
+_Choose an appropriate heading for your tsamples reference information, then list it. Often the table format fits nice for reference information._
